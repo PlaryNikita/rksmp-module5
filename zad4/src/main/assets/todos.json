@@ -1,0 +1,9 @@
+[
+  {"id": 1, "title": "Купить продукты", "description": "Молоко, хлеб, яйца, сыр", "isCompleted": false},
+  {"id": 2, "title": "Сдать отчёт по РКСМП", "description": "Модуль 5, задание 4 — Room и DataStore", "isCompleted": false},
+  {"id": 3, "title": "Позвонить маме", "description": "Обсудить планы на выходные", "isCompleted": true},
+  {"id": 4, "title": "Тренировка", "description": "Бег 5 км в парке", "isCompleted": false},
+  {"id": 5, "title": "Прочитать главу книги", "description": "«Чистая архитектура», глава 22", "isCompleted": true},
+  {"id": 6, "title": "Оплатить интернет", "description": "До 30 числа", "isCompleted": false},
+  {"id": 7, "title": "Подготовиться к защите ВКР", "description": "Сделать презентацию и речь", "isCompleted": false}
+]
